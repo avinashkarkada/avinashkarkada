@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Avinash%20Karkada%20Ashok&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Bioinformatics%20Engineer%20%7C%20Computational%20Biologist%20%7C%20Johns%20Hopkins&descAlignY=58&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Avinash%20Karkada%20Ashok&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Bioinformatics%20%7C%20Computational%20Biology&descAlignY=58&descAlign=50" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=2563EB&center=true&vCenter=true&width=900&lines=Bioinformatics+Engineer+at+Johns+Hopkins+School+of+Medicine;MS+Bioinformatics+at+Johns+Hopkins+University;PhIP-seq+%7C+NGS+pipelines+%7C+Immunology+%7C+Structural+Bioinformatics;Molecular+modeling+%7C+Docking+%7C+Machine+Learning+for+Biology)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=2563EB&center=true&vCenter=true&width=900&lines=Omics+data+analysis+and+biological+data+interpretation;Structural+bioinformatics+and+molecular+modeling;Reproducible+workflows+and+computational+tool+development;Applied+machine+learning+for+biological+data)](https://git.io/typing-svg)
 
 </div>
 
