@@ -19,9 +19,9 @@
 
 ## About Me
 
-I am a **Bioinformatics Engineer** at the **Johns Hopkins School of Medicine** and an **MS Bioinformatics** student at **Johns Hopkins University**.
+I am a **Bioinformatics Engineer** at the **Johns Hopkins School of Medicine** and an **MS Bioinformatics** candidate at **Johns Hopkins University**.
 
-My work sits at the intersection of **bioinformatics**, **computational biology**, **immunology**, and **structural biology**. I build and improve analysis pipelines, work with large-scale sequencing data, and use computational methods to study antibodies, epitopes, proteins, and biological systems.
+My work sits at the intersection of **bioinformatics**, **computational biology**, **immunology**, and **structural biology**. I build and improve workflow and analysis pipelines, work with large-scale sequencing data, and use computational methods to study antibodies, epitopes, proteins, and biological systems.
 
 ### I currently work on
 - PhIP-seq analysis and antibody profiling
