@@ -163,19 +163,6 @@ My work sits at the intersection of **bioinformatics**, **computational biology*
 
 ---
 
-## Featured Projects
-
-| Project | What it does |
-|---|---|
-| [PhIP-Seq-Pipeline-Installer](https://github.com/avinashkarkada/PhIP-Seq-Pipeline-Installer) | Installation and setup utilities for the PhIP-seq pipeline and dependencies used in the Larman Lab |
-| [ARscape-Groupwise](https://github.com/avinashkarkada/ARscape-Groupwise) | Groupwise-compatible extension of ARScape for antibody reactivity analysis |
-| [GROMACS-COLAB](https://github.com/avinashkarkada/GROMACS-COLAB) | Colab notebooks for running molecular dynamics workflows with GROMACS |
-| [MODELLER-GUI](https://github.com/avinashkarkada/MODELLER-GUI) | Tkinter-based interface for protein homology modeling using MODELLER |
-| [MSA-Gap-Analyzer](https://github.com/avinashkarkada/MSA-Gap-Analyzer) | Tools for inspecting and quantifying gap patterns in multiple sequence alignments |
-| [Sequence_diversity_calculator](https://github.com/avinashkarkada/Sequence_diversity_calculator) | Utilities for measuring sequence diversity across biological datasets |
-
----
-
 ## GitHub Stats
 
 <div align="center">
@@ -190,15 +177,6 @@ My work sits at the intersection of **bioinformatics**, **computational biology*
 <img height="170" src="https://streak-stats.demolab.com?user=avinashkarkada&theme=tokyonight&hide_border=true" />
 
 </div>
-
----
-
-## Current Focus
-
-- Improving scalable PhIP-seq and NGS analysis workflows
-- Building robust bioinformatics tools for reproducible research
-- Exploring structural and sequence-level determinants of antibody recognition
-- Applying machine learning to biological and biomedical datasets
 
 ---
 
