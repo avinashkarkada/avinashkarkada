@@ -24,11 +24,8 @@ I am a **Bioinformatics Engineer** at the **Johns Hopkins School of Medicine** a
 My work sits at the intersection of **bioinformatics**, **computational biology**, **immunology**, and **structural biology**. I build and improve workflow and analysis pipelines, work with large-scale sequencing data, and use computational methods to study antibodies, epitopes, proteins, and biological systems.
 
 ### I currently work on
-- PhIP-seq analysis and antibody profiling
-- NGS pipeline development and reproducible workflows
-- RNA-seq, scRNA-seq, ChIP-seq, and WGS data analysis
-- Structural bioinformatics, docking, and molecular dynamics
-- Machine learning and statistical analysis for biological data
+- PhIP-Seq antibody-proﬁling investigating inﬂuence of microbial dysbiosis on humoral immunity in early-onset, late-onset colorectal cancer, and polyp/healthy control cohorts.
+- Developing and maintaining computational pipelines for InFlux, a highly multiplexed NGS-based inﬂuenza A neutralization assay, analyzing samples to proﬁle humoral immunity across diverse patient cohorts.
 
 ---
 
