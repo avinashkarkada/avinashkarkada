@@ -1,4 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1d4ed8,100:06b6d4&text=Avinash%20Karkada%20Ashok&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Bioinformatics%20%7C%20Computational%20Biology&descAlignY=58&descAlign=50" />
 
 <div align="center">
 
